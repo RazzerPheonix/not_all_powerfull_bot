@@ -20,15 +20,15 @@ from apscheduler.schedulers.asyncio import AsyncIOScheduler
 
 
 # ================= НАСТРОЙКИ =================
-TOKEN = "9272570678:AAGgTHyZVX8ZsjT_hOBjvZkFRSr6H69CRJw"
+TOKEN = 
 
 # Данные для синхронизации с Journal
 JOURNAL_LOGIN = "Tolst_ac51"
 JOURNAL_PASSWORD = "0JvCS592"
-JOURNAL_APP_KEY = "6a56a5df2667e65aab73ce76d1dd737f7d1faef9c52e8b8c55ac75f565d8e8a6"
+JOURNAL_APP_KEY = 
 
 # Telegram ID (кому слать уведомления об изменениях)
-OWNER_TG_ID = 479258308
+OWNER_TG_ID = 
 
 DATA_FILE = Path("study_data.json")
 # =============================================
