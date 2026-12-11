@@ -31,8 +31,8 @@
    TOKEN = "ВАШ_ТОКЕН_ОТ_BOTFATHER"
    JOURNAL_LOGIN = "ВАШ_ЛОГИН_JOURNAL"
    JOURNAL_PASSWORD = "ВАШ_ПАРОЛЬ_JOURNAL"
-   JOURNAL_APP_KEY = "6a56a5df2667e65aab73ce76d1dd737f7d1faef9c52e8b8c55ac75f565d8e8a6"
-   OWNER_TG_ID = 123456789
+   JOURNAL_APP_KEY = 
+   OWNER_TG_ID = 
    ```
 
 3. Запустите бота:
